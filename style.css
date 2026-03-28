@@ -1,0 +1,243 @@
+:root{
+    --titulo: hsl(24, 5%, 18%);
+    --font-family-titulos: "Young Serif";
+    --font-family-textos: "Outfit";
+    --font-weight: 400;
+    --font-size: 2rem;
+    --font-size-parrafos: clamp(1rem, 1.5vw, 1.125rem);
+    --font-size-titulo:clamp(2rem, 2.5vw, 2.125rem);
+    --font-size-subtitulos:clamp(1.9rem, 2.3vw, 1.825rem);
+}
+
+@font-face {
+    font-family: "Outfit";
+    src: url(./assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: "Young Serif";
+    src: url(./assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: pink;
+}
+
+main{
+    width: 100%;
+    margin: 0 auto;
+    background-color: hsl(0, 0%, 100%);
+}
+.container{
+    width: 100%;
+    max-width: 375px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: hsl(0, 0%, 100%);
+}
+
+img{
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+}
+
+h1{
+    color: var(--titulo);
+    font-family: var(--font-family-titulos);
+    font-weight: var(--font-weight);
+    font-size: var( --font-size-titulo);
+    line-height: 1;
+    padding: 20px 0px;
+}
+
+
+h2{
+    font-family: var(--font-family-titulo);
+    font-size: var(--font-size-subtitulos);
+    color: hsl(14, 45%, 36%);
+}
+
+.texto-info{
+    font-family: var(--font-family-textos);
+    font-size: var(--font-size-parrafos);
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+}
+
+.preparacion{
+    font-family: var(--font-family-textos);
+    padding: 1.5rem 1.5rem 0 1.5rem;
+    background-color: hsl(330, 100%, 98%);
+    margin-bottom: 2.3rem;
+}
+.preparacion p{
+    color: hsl(332, 51%, 32%);
+    font-weight: 600;
+    font-family: var(--font-family-textos);
+}
+.preparacion ul{
+    padding: .7rem 1.5rem ;
+    color: hsl(30, 10%, 34%);
+    font-size: var(--font-size-parrafos);
+}
+
+
+.preparacion li{
+    margin-bottom: .7rem;
+    font-family: var(--font-family-textos);
+}
+
+.preparacion li span{
+    display: block;
+    margin-left: .7rem;
+}
+
+.ingredientes{
+    font-family: var(--font-family);
+}
+
+
+.ingredientes ul{
+    padding: .8rem 1.5rem 1.5rem;
+    color: hsl(30, 10%, 34%);
+    font-size: var(--font-size-parrafos);
+}
+
+.ingredientes li{
+    margin-bottom: .7rem;
+    font-family: var(--font-family-textos);
+}
+
+.ingredientes li span{
+    display: block;
+    margin-left: .7rem;
+    cursor: pointer;
+}
+
+.instrucciones ol{
+    padding: .8rem 0rem 1.5rem 1.5rem;
+    line-height: 1.6; 
+    font-size: var(--font-size-parrafos);
+}
+
+.instrucciones li{
+    margin-bottom: .7rem;
+    color: hsl(30, 10%, 34%);
+    font-family: var(--font-family-textos);
+}
+
+.instrucciones li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+.instrucciones li p{
+    cursor: pointer;
+    margin-left: .7rem;
+}
+
+.nutricion{
+    width: 100%;
+}
+.nutricion h2{
+    margin-bottom: 25px;
+}
+.nutricion p {
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+    font-weight: 400;
+    font-family: var(--font-family-textos);
+    font-size: var(--font-size-parrafos);
+}
+.tabla-nutricion{
+    width: 200px;
+    margin-top: 10px;
+    margin: 10px 0;
+   
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    padding-left: 20px;
+    font-family: var(--font-family-textos);
+}
+
+.tabla-nutricion span{
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+    padding: 10px;
+    color: hsl(30, 10%, 34%);
+    font-weight: 400;
+}
+.tabla-nutricion span strong{
+    color: hsl(332, 51%, 32%);
+}
+
+.tachado{
+    text-decoration: line-through;
+    text-decoration-color: red;         
+    text-decoration-thickness: 1.5px;
+}
+
+
+@media (min-width: 768px){
+    main{
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 1.5rem;
+    padding: 3rem;
+}
+  .container{
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 1.5rem;
+    padding: 3rem;
+  }
+
+  .tabla-nutricion{
+    width: 100%;
+    
+}
+}
+
+
+
+
+@media (min-width: 1024px){
+    main{
+    max-width: 900px;
+    border-radius: 1.5rem;
+    padding: 3rem;
+    }
+  .container{
+    max-width: 900px;
+    border-radius: 1.5rem;
+    padding: 3rem;
+  }
+  .tabla-nutricion{
+    width: 100%;
+    
+}
+}
+
+/* pantallas grandes */
+@media (min-width: 1280px){
+    main{
+    max-width: 1000px;
+    border-radius: 1.5rem;
+    padding: 3rem;
+    }
+    .container{
+    max-width: 1000px;
+    border-radius: 1.5rem;
+    padding: 3rem;
+  }
+  .tabla-nutricion{
+    width: 100%;
+    
+}
+}
